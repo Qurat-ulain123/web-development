@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Qurat-Ul-Ain | Register</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h2>Qurat-Ul-Ain<span>.</span></h2>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="index.html#about">About</a>
+            <a href="index.html#interests">Interests</a>
+            <a href="register.html" aria-current="page">Register</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="register-hero">
+            <h1>Join My Community</h1>
+            <p>
+                Create an account to connect with fellow learners and
+                photography enthusiasts. Complete the form below to register.
+            </p>
+        </section>
+
+        <section class="register-section">
+            <form class="register-form" id="entry-form">
+                <div class="form-field">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" autocomplete="name" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="email">Email address</label>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" name="username" minlength="3" autocomplete="username" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" minlength="8" autocomplete="new-password" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="user-type">User type</label>
+                    <select id="user-type" name="user_type" required>
+                        <option value="" selected disabled>Select your user type</option>
+                        <option value="student">Student</option>
+                        <option value="photography-enthusiast">Photography enthusiast</option>
+                        <option value="website-visitor">Website visitor</option>
+                    </select>
+                </div>
+
+                <div class="terms-field">
+                    <input type="checkbox" id="terms" name="terms" value="accepted" required>
+                    <label for="terms">
+                        I accept the Terms of Use: I will use this community respectfully
+                        and provide accurate registration information.
+                    </label>
+                </div>
+
+                <button type="submit">Save details</button>
+            </form>
+
+            <div class="saved-data">
+                <div class="table-container">
+                    <table>
+                        <caption>Saved registration details</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col" data-field="name">Name</th>
+                                <th scope="col" data-field="email">Email address</th>
+                                <th scope="col" data-field="username">Username</th>
+                                <th scope="col" data-field="password">Password</th>
+                                <th scope="col" data-field="user_type">User type</th>
+                                <th scope="col" data-field="terms">Acceptance of the terms of use</th>
+                            </tr>
+                        </thead>
+                        <tbody id="table-rows"></tbody>
+                    </table>
+                </div>
+                <button id="clear-table" class="clear-table" type="button">Clear saved data</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p><strong>Qurat-Ul-Ain.</strong></p>
+        <p>My Personal Website | HTML and CSS Project</p>
+        <a href="index.html">Back to Home</a>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            document.querySelector("#clear-table").addEventListener("click", () => {
+                window.location.reload();
+            });
+        });
+    </script>
+</body>
+</html>
